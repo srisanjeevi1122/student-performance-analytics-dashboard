@@ -9,3 +9,54 @@ A complete data analytics project that generates, cleans, analyzes, and visualiz
 - **Outputs**: Cleaned dataset, statistical summaries, correlation heatmap, 6 visualizations, insights, and dashboard mock-up.
 
 ## 📂 Repository Structure
+student-performance-analytics-dashboard/
+
+├── data/
+│   └── student_performance_data.csv
+
+├── visualizations/
+│   ├── attendance_distribution.png
+│   ├── class_wise_performance.png
+│   ├── correlation_heatmap.png
+│   ├── gender_comparison.png
+│   ├── marks_vs_attendance.png
+│   ├── subject_wise_performance.png
+│   └── top_10_students.png
+
+├── student_performance_analysis.py
+
+├── dashboard_design_recommendations.txt
+
+├── requirements.txt
+
+└── README.md
+## 🛠️ Technologies Used
+
+### Programming Language
+- Python
+
+### Libraries
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+### Development Environment
+- Visual Studio Code (VS Code)
+
+### Data Analysis Techniques
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Correlation Analysis
+- Statistical Analysis
+- Feature Engineering
+
+### Visualization
+- Bar Charts
+- Histograms
+- Scatter Plots
+- Heatmaps
+
+### Version Control
+- Git
+- GitHub
