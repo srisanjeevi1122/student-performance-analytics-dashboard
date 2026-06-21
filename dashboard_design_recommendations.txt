@@ -1,0 +1,7 @@
+
+## 🔧 How to Run
+### Prerequisites
+- Python 3.7+ installed.
+- Install required libraries:
+```bash
+pip install pandas numpy matplotlib seaborn
